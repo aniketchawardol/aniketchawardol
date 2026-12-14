@@ -28,7 +28,7 @@
         <text class="text-primary" x="480" y="185" text-anchor="end">29</text>
 
         <text class="text-secondary" x="40" y="215">Total Commits</text>
-        <text class="text-primary" x="240" y="215" text-anchor="end">1227</text>
+        <text class="text-primary" x="240" y="215" text-anchor="end">1229</text>
         
         <text class="text-secondary" x="280" y="215">Issues Opened</text>
         <text class="text-primary" x="480" y="215" text-anchor="end">12</text>
@@ -40,19 +40,19 @@
         <g transform="translate(40, 295)">
             <rect width="440" height="8" class="bar-bg"/>
             <clipPath id="corners"><rect width="440" height="8" rx="4" ry="4"/></clipPath>
-            <g clip-path="url(#corners)"><rect x="0" y="0" width="275.6546557186374" height="8" fill="#3572A5"/>
-<rect x="275.6546557186374" y="0" width="101.58879102139484" height="8" fill="#f1e05a"/>
-<rect x="377.24344674003225" y="0" width="43.858644309677224" height="8" fill="#e34c26"/>
-<rect x="421.1020910497095" y="0" width="7.240142406557892" height="8" fill="#3178c6"/>
-<rect x="428.34223345626737" y="0" width="6.752914476068028" height="8" fill="#663399"/>
-<rect x="435.0951479323354" y="0" width="2.917863038533762" height="8" fill="#555555"/>
-<rect x="438.0130109708692" y="0" width="1.2020611970823158" height="8" fill="#f34b7d"/>
-<rect x="439.2150721679515" y="0" width="0.48601592071252403" height="8" fill="#384d54"/>
-<rect x="439.70108808866405" y="0" width="0.08625469582055185" height="8" fill="#89e051"/>
-<rect x="439.7873427844846" y="0" width="0.07246808460333251" height="8" fill="#c6538c"/>
-<rect x="439.85981086908794" y="0" width="0.06368101371763225" height="8" fill="#DA3434"/>
-<rect x="439.9234918828056" y="0" width="0.054489939572819356" height="8" fill="#427819"/>
-<rect x="439.9779818223784" y="0" width="0.0220181776216397" height="8" fill="#C1F12E"/>
+            <g clip-path="url(#corners)"><rect x="0" y="0" width="271.77197074599394" height="8" fill="#3572A5"/>
+<rect x="271.77197074599394" y="0" width="106.35500293814218" height="8" fill="#f1e05a"/>
+<rect x="378.12697368413615" y="0" width="43.24117422939823" height="8" fill="#e34c26"/>
+<rect x="421.36814791353436" y="0" width="7.1382110454003795" height="8" fill="#3178c6"/>
+<rect x="428.50635895893475" y="0" width="6.657842621721295" height="8" fill="#663399"/>
+<rect x="435.164201580656" y="0" width="2.876783494170167" height="8" fill="#555555"/>
+<rect x="438.0409850748262" y="0" width="1.185137809787855" height="8" fill="#f34b7d"/>
+<rect x="439.2261228846141" y="0" width="0.47917347735152366" height="8" fill="#384d54"/>
+<rect x="439.7052963619656" y="0" width="0.08504034697801355" height="8" fill="#89e051"/>
+<rect x="439.79033670894364" y="0" width="0.07144783250201958" height="8" fill="#c6538c"/>
+<rect x="439.8617845414457" y="0" width="0.06278447162721024" height="8" fill="#DA3434"/>
+<rect x="439.92456901307287" y="0" width="0.05372279530988093" height="8" fill="#427819"/>
+<rect x="439.9782918083828" y="0" width="0.021708191617338356" height="8" fill="#C1F12E"/>
 </g>
         </g>
         
@@ -60,37 +60,37 @@
         <g transform="translate(0, 330)">
             <circle cx="48" cy="-4" r="4" fill="#3572A5"/>
             <text x="60" y="0" class="text-secondary">Python</text>
-            <text x="240" y="0" class="text-secondary" text-anchor="end">62.65%</text>
+            <text x="240" y="0" class="text-secondary" text-anchor="end">61.77%</text>
         </g>
         
         <g transform="translate(0, 330)">
             <circle cx="288" cy="-4" r="4" fill="#f1e05a"/>
             <text x="300" y="0" class="text-secondary">JavaScript</text>
-            <text x="480" y="0" class="text-secondary" text-anchor="end">23.09%</text>
+            <text x="480" y="0" class="text-secondary" text-anchor="end">24.17%</text>
         </g>
         
         <g transform="translate(0, 358)">
             <circle cx="48" cy="-4" r="4" fill="#e34c26"/>
             <text x="60" y="0" class="text-secondary">HTML</text>
-            <text x="240" y="0" class="text-secondary" text-anchor="end">9.97%</text>
+            <text x="240" y="0" class="text-secondary" text-anchor="end">9.83%</text>
         </g>
         
         <g transform="translate(0, 358)">
             <circle cx="288" cy="-4" r="4" fill="#3178c6"/>
             <text x="300" y="0" class="text-secondary">TypeScript</text>
-            <text x="480" y="0" class="text-secondary" text-anchor="end">1.65%</text>
+            <text x="480" y="0" class="text-secondary" text-anchor="end">1.62%</text>
         </g>
         
         <g transform="translate(0, 386)">
             <circle cx="48" cy="-4" r="4" fill="#663399"/>
             <text x="60" y="0" class="text-secondary">CSS</text>
-            <text x="240" y="0" class="text-secondary" text-anchor="end">1.53%</text>
+            <text x="240" y="0" class="text-secondary" text-anchor="end">1.51%</text>
         </g>
         
         <g transform="translate(0, 386)">
             <circle cx="288" cy="-4" r="4" fill="#555555"/>
             <text x="300" y="0" class="text-secondary">C</text>
-            <text x="480" y="0" class="text-secondary" text-anchor="end">0.66%</text>
+            <text x="480" y="0" class="text-secondary" text-anchor="end">0.65%</text>
         </g>
         
         <g transform="translate(0, 414)">
@@ -132,7 +132,7 @@
         <g transform="translate(0, 498)">
             <circle cx="48" cy="-4" r="4" fill="#C1F12E"/>
             <text x="60" y="0" class="text-secondary">Batchfile</text>
-            <text x="240" y="0" class="text-secondary" text-anchor="end">0.01%</text>
+            <text x="240" y="0" class="text-secondary" text-anchor="end">0.0%</text>
         </g>
         
 
