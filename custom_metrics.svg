@@ -40,19 +40,19 @@
         <g transform="translate(40, 295)">
             <rect width="440" height="8" class="bar-bg"/>
             <clipPath id="corners"><rect width="440" height="8" rx="4" ry="4"/></clipPath>
-            <g clip-path="url(#corners)"><rect x="0" y="0" width="271.77197074599394" height="8" fill="#3572A5"/>
-<rect x="271.77197074599394" y="0" width="106.35500293814218" height="8" fill="#f1e05a"/>
-<rect x="378.12697368413615" y="0" width="43.24117422939823" height="8" fill="#e34c26"/>
-<rect x="421.36814791353436" y="0" width="7.1382110454003795" height="8" fill="#3178c6"/>
-<rect x="428.50635895893475" y="0" width="6.657842621721295" height="8" fill="#663399"/>
-<rect x="435.164201580656" y="0" width="2.876783494170167" height="8" fill="#555555"/>
-<rect x="438.0409850748262" y="0" width="1.185137809787855" height="8" fill="#f34b7d"/>
-<rect x="439.2261228846141" y="0" width="0.47917347735152366" height="8" fill="#384d54"/>
-<rect x="439.7052963619656" y="0" width="0.08504034697801355" height="8" fill="#89e051"/>
-<rect x="439.79033670894364" y="0" width="0.07144783250201958" height="8" fill="#c6538c"/>
-<rect x="439.8617845414457" y="0" width="0.06278447162721024" height="8" fill="#DA3434"/>
-<rect x="439.92456901307287" y="0" width="0.05372279530988093" height="8" fill="#427819"/>
-<rect x="439.9782918083828" y="0" width="0.021708191617338356" height="8" fill="#C1F12E"/>
+            <g clip-path="url(#corners)"><rect x="0" y="0" width="271.72462392155427" height="8" fill="#3572A5"/>
+<rect x="271.72462392155427" y="0" width="106.32871294796826" height="8" fill="#f1e05a"/>
+<rect x="378.0533368695225" y="0" width="43.411645064168106" height="8" fill="#e34c26"/>
+<rect x="421.46498193369064" y="0" width="7.101112120986301" height="8" fill="#3178c6"/>
+<rect x="428.5660940546769" y="0" width="6.623240282477875" height="8" fill="#663399"/>
+<rect x="435.1893343371548" y="0" width="2.861832188762258" height="8" fill="#555555"/>
+<rect x="438.05116652591704" y="0" width="1.1789783760381458" height="8" fill="#f34b7d"/>
+<rect x="439.2301449019552" y="0" width="0.476683102591737" height="8" fill="#384d54"/>
+<rect x="439.70682800454694" y="0" width="0.08459837273760251" height="8" fill="#89e051"/>
+<rect x="439.79142637728455" y="0" width="0.0710765016852808" height="8" fill="#c6538c"/>
+<rect x="439.86250287896985" y="0" width="0.06245816628929555" height="8" fill="#DA3434"/>
+<rect x="439.9249610452591" y="0" width="0.053443585587747734" height="8" fill="#427819"/>
+<rect x="439.97840463084685" y="0" width="0.021595369153158493" height="8" fill="#C1F12E"/>
 </g>
         </g>
         
@@ -60,7 +60,7 @@
         <g transform="translate(0, 330)">
             <circle cx="48" cy="-4" r="4" fill="#3572A5"/>
             <text x="60" y="0" class="text-secondary">Python</text>
-            <text x="240" y="0" class="text-secondary" text-anchor="end">61.77%</text>
+            <text x="240" y="0" class="text-secondary" text-anchor="end">61.76%</text>
         </g>
         
         <g transform="translate(0, 330)">
@@ -72,13 +72,13 @@
         <g transform="translate(0, 358)">
             <circle cx="48" cy="-4" r="4" fill="#e34c26"/>
             <text x="60" y="0" class="text-secondary">HTML</text>
-            <text x="240" y="0" class="text-secondary" text-anchor="end">9.83%</text>
+            <text x="240" y="0" class="text-secondary" text-anchor="end">9.87%</text>
         </g>
         
         <g transform="translate(0, 358)">
             <circle cx="288" cy="-4" r="4" fill="#3178c6"/>
             <text x="300" y="0" class="text-secondary">TypeScript</text>
-            <text x="480" y="0" class="text-secondary" text-anchor="end">1.62%</text>
+            <text x="480" y="0" class="text-secondary" text-anchor="end">1.61%</text>
         </g>
         
         <g transform="translate(0, 386)">
